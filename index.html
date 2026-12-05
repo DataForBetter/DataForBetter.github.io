@@ -133,12 +133,9 @@ section.block{padding-block:clamp(3.5rem,7vw,5.5rem);border-bottom:1px solid var
 .role .org{color:var(--accent);font-size:.9375rem;margin-top:.15rem}
 .role ul{margin-top:.85rem;padding-left:1.1rem;display:grid;gap:.4rem;color:var(--muted);max-width:var(--measure)}
 .edu{margin-top:3rem;display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);gap:2rem}
-.edu-card{background:var(--surface);border:1px solid var(--rule);padding:1.5rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem 2rem;align-items:start}
+.edu-card{background:var(--surface);border:1px solid var(--rule);padding:1.5rem;display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;align-items:start}
 .edu-card h3{font-size:var(--step-2)}
 .edu-card .sub{color:var(--muted)}
-.grade{text-align:right}
-.grade .num{font-size:var(--step-3);font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1}
-.grade .of{font-family:var(--font-mono);font-size:var(--step--1);color:var(--muted)}
 .edu-card .course{grid-column:1/-1;color:var(--muted);font-size:.9375rem;border-top:1px solid var(--rule);padding-top:1rem}
 
 /* Skills */
@@ -227,8 +224,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 @media (max-width: 520px){
   .contact-row{grid-template-columns:minmax(0,1fr) auto}
   .contact-row .eyebrow{grid-column:1/-1}
-  .edu-card{grid-template-columns:minmax(0,1fr)}
-  .grade{text-align:left}
   .cs-next{grid-template-columns:minmax(0,1fr)}
   .cs-next a.right{text-align:left}
   .nav{gap:1rem}
@@ -386,10 +381,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
           <div>
             <h3>B.Sc. Business Administration</h3>
             <p class="sub">Lead City University, Ibadan · First Class Honours</p>
-          </div>
-          <div class="grade">
-            <div class="num">4.52</div>
-            <div class="of">CGPA out of 5.00</div>
           </div>
           <p class="course">Relevant coursework: Statistics, Analysis of Business Decisions, Management Accounting, Business Policy and Strategy, Operations Management.</p>
         </div>
